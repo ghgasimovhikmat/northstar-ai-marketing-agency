@@ -1,0 +1,3 @@
+Dashboard (web page, sample data): https://claude.ai/artifact/RCSnosvZpqqye3ZKkq6F79
+Private until you press Share on that page.
+It is not the Google Sheet. Put your Sheet link in 0-SUBMISSION-CHECKLIST.md after you create it.
